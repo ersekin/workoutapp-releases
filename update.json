@@ -1,0 +1,12 @@
+{
+  "versionCode": 17,
+  "versionName": "1.9.1",
+  "required": false,
+  "apkUrl": "https://github.com/ersekin/workoutapp-releases/releases/download/v1.9.1/workoutapp_1.9.1.apk",
+  "apkSha256": "00E8A66D48A7B3EFF377B23CA416139215C4947BF2E31BE6B645D04603D83389",
+  "releaseNotes": [
+    "Изменено название приложения на «Дневник тренировок»",
+    "Обновлена иконка приложения",
+    "Проверка механизма обновлений"
+  ]
+}
